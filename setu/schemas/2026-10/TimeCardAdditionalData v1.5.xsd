@@ -2,20 +2,10 @@
 <xsd:schema xmlns="http://ns.hr-xml.org/2007-04-15" xmlns:xsd="http://www.w3.org/2001/XMLSchema"
 	targetNamespace="http://ns.hr-xml.org/2007-04-15" elementFormDefault="qualified"
 	version="2007-04-15">
-	<xsd:annotation>
-		<xsd:documentation> "Copyright The HR-XML Consortium. All Rights Reserved.
-			http://www.hr-xml.org" Name: TimeCardAdditionalData.xsd Status: Recommendation Date this
-			version: 2007-04-15 Purpose: Defines the TimeCardAdditionalData Schema Author(s): SIDES
-			Workgroup Documentation: ExtendedTimeCard.html 2006-July: Added Reference Id's to match
-			other SIDES schemas: StaffingSupplierOrgUnitId, StaffingCustomerOrgUnitId, InvoiceId,
-			BillToEntityId. 2004-May: Made changes and additions based on global SIDES feedback. See
-			scope section in ExtendedTimeCard.doc for details. Terms of license can be found in
-			license.txt. </xsd:documentation>
-	</xsd:annotation>
-	<xsd:include schemaLocation="../SIDES/CustomerReportingRequirements.xsd" />
-	<xsd:include schemaLocation="../CPO/EntityIdType.xsd" />
-	<xsd:include schemaLocation="../TimeCard/TimeCard.xsd" />
-	<xsd:include schemaLocation="../CPO/UserArea.xsd" />
+	<xsd:include schemaLocation="../../../hr-xml/SIDES/CustomerReportingRequirements.xsd" />
+	<xsd:include schemaLocation="../../../hr-xml/CPO/EntityIdType.xsd" />
+	<xsd:include schemaLocation="../../../hr-xml/TimeCard/TimeCard.xsd" />
+	<xsd:include schemaLocation="../../../hr-xml/CPO/UserArea.xsd" />
 	<xsd:element name="StaffingAdditionalData">
 		<xsd:complexType>
 			<xsd:sequence>
